@@ -1,0 +1,23 @@
+name: wallet_unsaac_sesion04
+description: Wallet UNSAAC - Sesion 4 Navegacion protegida con GoRouter
+publish_to: 'none'
+version: 4.0.0+4
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  equatable: ^2.0.7
+  firebase_core: ^5.1.0
+  firebase_auth: ^7.0.1
+  flutter_bloc: ^9.1.1
+  go_router: ^14.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^10.0.0
+  flutter_lints: ^5.0.0
